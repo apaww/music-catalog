@@ -1,0 +1,119 @@
+\doxysection{Music\+Catalog.\+hpp}
+\hypertarget{MusicCatalog_8hpp_source}{}\label{MusicCatalog_8hpp_source}\index{MusicCatalog/MusicCatalog.hpp@{MusicCatalog/MusicCatalog.hpp}}
+\doxymbox{\hyperlink{MusicCatalog_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <algorithm>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <iterator>}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{CatalogItem_8hpp}{CatalogItem.hpp}}"{}}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{Track_8hpp}{Track.hpp}}"{}}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{Album_8hpp}{Album.hpp}}"{}}}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00024\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classMusicCatalog_af3f30f5baf63655200d5ae74401cf121}{MusicCatalog}}\ \{}
+\DoxyCodeLine{00025\ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00026\ \ \ \ \ std::vector<CatalogItem*>\ items;\ }
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{void}\ copyItems(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classMusicCatalog_af3f30f5baf63655200d5ae74401cf121}{MusicCatalog}}\&\ other);}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00032\ \ \ \ \ \doxymbox{\hyperlink{classMusicCatalog_af3f30f5baf63655200d5ae74401cf121}{MusicCatalog}}();}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00035\ \ \ \ \ \doxymbox{\hyperlink{classMusicCatalog_a1eb97766266504a31eeae883b8349fa5}{MusicCatalog}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classMusicCatalog_af3f30f5baf63655200d5ae74401cf121}{MusicCatalog}}\&\ other);}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00038\ \ \ \ \ \doxymbox{\hyperlink{classMusicCatalog_af3f30f5baf63655200d5ae74401cf121}{MusicCatalog}}\&\ \doxymbox{\hyperlink{classMusicCatalog_a04dcdb70fe05aa4e1dfac11f8bd03941}{operator=}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classMusicCatalog_af3f30f5baf63655200d5ae74401cf121}{MusicCatalog}}\&\ other);}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00041\ \ \ \ \ \doxymbox{\hyperlink{classMusicCatalog_a55a2f66cae9b7b51a1295a1ff9a398b8}{\string~MusicCatalog}}();}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{classMusicCatalog_aa693969fc6c63266400718154490a21b}{addItem}}(\doxymbox{\hyperlink{classCatalogItem}{CatalogItem}}*\ item)\ \{\ items.push\_back(item);\ \}}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keyword}{const}\ std::vector<CatalogItem*>\&\ \doxymbox{\hyperlink{classMusicCatalog_ad85880118472fd0d31b9b262c5bd1bca}{getItems}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ items;\ \}}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{classMusicCatalog_a4d31691f35bac8a53b91dc9560948997}{removeItem}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ item\_id)\ \{}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ std::vector<CatalogItem*>::const\_iterator\ it\ =\ std::find\_if(items.begin(),\ items.end(),\ [item\_id](\doxymbox{\hyperlink{classCatalogItem}{CatalogItem}}*\ item)\ \{}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ return\ item-\/>getItemId()\ ==\ item\_id;}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \});}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (it\ ==\ items.end())\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \textcolor{keyword}{delete}\ *it;}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ items.erase(it);}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00061\ \ \ \ \ \}}
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00064\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{classMusicCatalog_a29b7ccd488b3a31abe0a9896700ebc51}{clear}}()\ \{}
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\doxymbox{\hyperlink{classCatalogItem}{CatalogItem}}*\ item:\ items)\ \textcolor{keyword}{delete}\ item;}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ items.clear();}
+\DoxyCodeLine{00067\ \ \ \ \ \}}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00070\ \ \ \ \ \doxymbox{\hyperlink{classCatalogItem}{CatalogItem}}*\ \doxymbox{\hyperlink{classMusicCatalog_aa1e5955c9df7200fabc4c5b967250ce4}{findItem}}(\textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ item\_id)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\doxymbox{\hyperlink{classCatalogItem}{CatalogItem}}*\ item:\ items)\ \{}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (item-\/>getItemId()\ ==\ item\_id)\ \textcolor{keywordflow}{return}\ item;}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00074\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00075\ \ \ \ \ \}}
+\DoxyCodeLine{00076\ }
+\DoxyCodeLine{00078\ \ \ \ \ std::vector<CatalogItem*>\ \doxymbox{\hyperlink{classMusicCatalog_a1c634267bee14782271c763bea45eac5}{findByArtist}}(\textcolor{keyword}{const}\ std::string\&\ artist)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ std::vector<CatalogItem*>\ result;}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ std::copy\_if(items.begin(),\ items.end(),\ std::back\_inserter(result),\ [\&artist](\doxymbox{\hyperlink{classCatalogItem}{CatalogItem}}*\ item)\ \{}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ return\ item-\/>getArtist().find(artist)\ !=\ std::string::npos;}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \});}
+\DoxyCodeLine{00083\ }
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ result;}
+\DoxyCodeLine{00085\ \ \ \ \ \}}
+\DoxyCodeLine{00086\ }
+\DoxyCodeLine{00088\ \ \ \ \ std::vector<CatalogItem*>\ \doxymbox{\hyperlink{classMusicCatalog_ae19d155f7233ea576d34fc0bf01b9a36}{findByGenre}}(\textcolor{keyword}{const}\ std::string\&\ genre)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00089\ \ \ \ \ \ \ std::vector<CatalogItem*>\ result;}
+\DoxyCodeLine{00090\ \ \ \ \ \ \ std::copy\_if(items.begin(),\ items.end(),\ std::back\_inserter(result),\ [\&genre](\doxymbox{\hyperlink{classCatalogItem}{CatalogItem}}*\ item)\ \{}
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ const\ Track*\ track\ =\ dynamic\_cast<const\ Track*>(item);}
+\DoxyCodeLine{00092\ }
+\DoxyCodeLine{00093\ \ \ \ \ \ \ \ \ if\ (track\ !=\ nullptr)\ return\ track-\/>getGenre().find(genre)\ !=\ std::string::npos;}
+\DoxyCodeLine{00094\ }
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \ \ const\ Album*\ album\ =\ dynamic\_cast<const\ Album*>(item);}
+\DoxyCodeLine{00096\ }
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ if\ (album\ ==\ nullptr)\ return\ false;}
+\DoxyCodeLine{00098\ }
+\DoxyCodeLine{00099\ \ \ \ \ \ \ \ \ for\ (size\_t\ i\ =\ 0;\ i\ <\ album-\/>getTrackCount();\ ++i)\ \{}
+\DoxyCodeLine{00100\ \ \ \ \ \ \ \ \ \ \ if\ (album-\/>getTrack(i).getGenre().find(genre)\ !=\ std::string::npos)\ return\ true;}
+\DoxyCodeLine{00101\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00102\ }
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00104\ \ \ \ \ \ \ \});}
+\DoxyCodeLine{00105\ }
+\DoxyCodeLine{00106\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ result;}
+\DoxyCodeLine{00107\ \ \ \ \ \}}
+\DoxyCodeLine{00108\ }
+\DoxyCodeLine{00110\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{classMusicCatalog_a0b4df7f9cfddb0a2dba1884041a26364}{sortByTitle}}()\ \{}
+\DoxyCodeLine{00111\ \ \ \ \ \ \ std::sort(items.begin(),\ items.end(),\ [](\doxymbox{\hyperlink{classCatalogItem}{CatalogItem}}*\ first,\ \doxymbox{\hyperlink{classCatalogItem}{CatalogItem}}*\ second)\ \{}
+\DoxyCodeLine{00112\ \ \ \ \ \ \ \ \ return\ *first\ <\ *second;}
+\DoxyCodeLine{00113\ \ \ \ \ \ \ \});}
+\DoxyCodeLine{00114\ \ \ \ \ \}}
+\DoxyCodeLine{00115\ }
+\DoxyCodeLine{00117\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{classMusicCatalog_a531ba53be95f0317b9803c217c66af42}{getTotalDuration}}()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00118\ \ \ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ duration\ =\ 0;}
+\DoxyCodeLine{00119\ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\doxymbox{\hyperlink{classCatalogItem}{CatalogItem}}*\ item:\ items)\ duration\ +=\ item-\/>getDuration();}
+\DoxyCodeLine{00120\ }
+\DoxyCodeLine{00121\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ duration;}
+\DoxyCodeLine{00122\ \ \ \ \ \}}
+\DoxyCodeLine{00123\ }
+\DoxyCodeLine{00125\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \doxymbox{\hyperlink{classMusicCatalog_a91afaccb5e36aaf73191659ef0e82fc5}{getSize}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ items.size();\ \}}
+\DoxyCodeLine{00126\ }
+\DoxyCodeLine{00128\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{classMusicCatalog_a6e64b8c77a0cd937ad4218a8d756504a}{isEmpty}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ items.empty();\ \}}
+\DoxyCodeLine{00129\ }
+\DoxyCodeLine{00131\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{classMusicCatalog_a206320a858ee49e4052bcbc151964f6e}{printAll}}(std::ostream\&\ os\ =\ std::cout)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00132\ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\doxymbox{\hyperlink{classCatalogItem}{CatalogItem}}*\ item:\ items)\ item-\/>printItem(os);}
+\DoxyCodeLine{00133\ \ \ \ \ \}}
+\DoxyCodeLine{00134\ }
+\DoxyCodeLine{00135\ \ \ \ \ \textcolor{keyword}{friend}\ std::ostream\&\ operator<<(std::ostream\&\ os,\ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{classMusicCatalog}{MusicCatalog}}\&\ catalog);}
+\DoxyCodeLine{00136\ \};}
+\DoxyCodeLine{00137\ }
+\DoxyCodeLine{00138\ std::ostream\&\ operator<<(std::ostream\&\ os,\ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{classMusicCatalog}{MusicCatalog}}\&\ catalog);}
+
+\end{DoxyCode}

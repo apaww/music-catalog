@@ -1,0 +1,240 @@
+\doxysection{Album Class Reference}
+\hypertarget{classAlbum}{}\label{classAlbum}\index{Album@{Album}}
+
+
+\doxylink{classAlbum}{Album} contains (owns) tracks.  
+
+
+
+
+{\ttfamily \+\#include $<$Album.\+hpp$>$}
+
+Inheritance diagram for Album:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classAlbum}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classAlbum_a439f7c6bdfffc9292df6e66777ee0de4}{Album}} (const std::\+string \&\doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}}, const std::\+string \&\doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}}, unsigned int \doxymbox{\hyperlink{classCatalogItem_a6fc38c9cee1c05683e31ec42666712bc}{year}})
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{classAlbum_a0fdd10c391276d88de0993d38c454c21}{add\+Track}} (const \doxymbox{\hyperlink{classTrack}{Track}} \&track)
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+size\+\_\+t \doxymbox{\hyperlink{classAlbum_a5d702e03641a31812abacc85054995aa}{get\+Track\+Count}} () const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+const \doxymbox{\hyperlink{classTrack}{Track}} \& \doxymbox{\hyperlink{classAlbum_acf226753aa866f27bb95ad5f01f3e602}{get\+Track}} (size\+\_\+t index) const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+unsigned int \doxymbox{\hyperlink{classAlbum_ae311b312a5b8c8793412e4e41ef782dc}{get\+Duration}} () const override
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{classAlbum_a68cff4a751da9a6dc4467273e729582e}{print\+Item}} (std::\+ostream \&os=std::\+cout) const override
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+std::\+string \doxymbox{\hyperlink{classAlbum_a983fba6619ab87a26f5d806bd25dd2e3}{get\+Type}} () const override
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{classAlbum_a2b1758e756deedfd92c35136996b8250}{save\+Item}} (std::\+ostream \&os) const override
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{classAlbum_aaefe6bb3488a096dbb6a66808e3d2508}{play}} () const override
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{classAlbum_a5822853daa4b1eceefdb496f3e055494}{clone}} () const override
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}}}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classCatalogItem_a46c048d642b8a92c1d9bf48222b6f4a7}{Catalog\+Item}} (const std::\+string \&\doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}}, const std::\+string \&\doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}}, unsigned int \doxymbox{\hyperlink{classCatalogItem_a6fc38c9cee1c05683e31ec42666712bc}{year}})
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+virtual \doxymbox{\hyperlink{classCatalogItem_a8422d4461f27a3489a37d325cea25878}{\texorpdfstring{$\sim$}{\string~}\+Catalog\+Item}} ()=default
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+unsigned int \doxymbox{\hyperlink{classCatalogItem_ac0dd8eb651f7e62ccaf0a20458b8ed2a}{get\+Item\+Id}} () const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+const std::\+string \& \doxymbox{\hyperlink{classCatalogItem_a058e1af8efc34e659cb8e9ae13012998}{get\+Title}} () const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+const std::\+string \& \doxymbox{\hyperlink{classCatalogItem_a2da8c1d3edadf46a556b829464481c53}{get\+Artist}} () const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+unsigned int \doxymbox{\hyperlink{classCatalogItem_aa6689a169f32c49efc86e598a5de3cba}{get\+Year}} () const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{classCatalogItem_acba4e1ed1a8999fe6080486bdc7f03ae}{operator$<$}} (const \doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}} \&other) const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{classCatalogItem_a6fea5cfad999e06eef5b5accbb4298fc}{operator==}} (const \doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}} \&other) const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classAlbum_aa92a36301046828e79e4846aeaa4e41e}\label{classAlbum_aa92a36301046828e79e4846aeaa4e41e} 
+std::\+vector$<$ \doxymbox{\hyperlink{classTrack}{Track}} $>$ {\bfseries tracks}
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Attributes inherited from \doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}}}
+\begin{DoxyCompactItemize}
+\item 
+const unsigned int {\bfseries item\+\_\+id}
+\begin{DoxyCompactList}\small\item\em unique id \end{DoxyCompactList}\item 
+std::\+string {\bfseries title}
+\begin{DoxyCompactList}\small\item\em title \end{DoxyCompactList}\item 
+std::\+string {\bfseries artist}
+\begin{DoxyCompactList}\small\item\em artist \end{DoxyCompactList}\item 
+unsigned int {\bfseries year}
+\begin{DoxyCompactList}\small\item\em release year \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Member Functions inherited from \doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}}}
+\begin{DoxyCompactItemize}
+\item 
+void {\bfseries validate} () const
+\end{DoxyCompactItemize}
+\doxysubsection*{Static Protected Attributes inherited from \doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}}}
+\begin{DoxyCompactItemize}
+\item 
+static unsigned int {\bfseries last\+\_\+id}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\doxylink{classAlbum}{Album} contains (owns) tracks. 
+
+\begin{DoxyAuthor}{Author}
+apaww 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+1.\+0.\+0 
+\end{DoxyVersion}
+\begin{DoxyDate}{Date}
+2026-\/12-\/08 
+\end{DoxyDate}
+
+
+\label{doc-constructors}
+\Hypertarget{classAlbum_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classAlbum_a439f7c6bdfffc9292df6e66777ee0de4}\index{Album@{Album}!Album@{Album}}
+\index{Album@{Album}!Album@{Album}}
+\doxysubsubsection{\texorpdfstring{Album()}{Album()}}
+{\footnotesize\ttfamily \label{classAlbum_a439f7c6bdfffc9292df6e66777ee0de4} 
+Album::\+\+Album (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{title}{, }\item[{const std::\+string \&}]{artist}{, }\item[{unsigned int}]{year}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Constructor with title, artist and year 
+
+\label{doc-func-members}
+\Hypertarget{classAlbum_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classAlbum_a0fdd10c391276d88de0993d38c454c21}\index{Album@{Album}!addTrack@{addTrack}}
+\index{addTrack@{addTrack}!Album@{Album}}
+\doxysubsubsection{\texorpdfstring{addTrack()}{addTrack()}}
+{\footnotesize\ttfamily \label{classAlbum_a0fdd10c391276d88de0993d38c454c21} 
+void Album::\+add\+Track (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classTrack}{Track}} \&}]{track}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Add a track to the album \Hypertarget{classAlbum_a5822853daa4b1eceefdb496f3e055494}\index{Album@{Album}!clone@{clone}}
+\index{clone@{clone}!Album@{Album}}
+\doxysubsubsection{\texorpdfstring{clone()}{clone()}}
+{\footnotesize\ttfamily \label{classAlbum_a5822853daa4b1eceefdb496f3e055494} 
+\doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}} \texorpdfstring{$\ast$}{*} Album::\+clone (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+! 
+
+Creates a copy 
+
+Implements \doxymbox{\hyperlink{classCatalogItem_a42323f01b595e2a340cdedbfa7057811}{Catalog\+Item}}.
+
+\Hypertarget{classAlbum_ae311b312a5b8c8793412e4e41ef782dc}\index{Album@{Album}!getDuration@{getDuration}}
+\index{getDuration@{getDuration}!Album@{Album}}
+\doxysubsubsection{\texorpdfstring{getDuration()}{getDuration()}}
+{\footnotesize\ttfamily \label{classAlbum_ae311b312a5b8c8793412e4e41ef782dc} 
+unsigned int Album::\+get\+Duration (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+! 
+
+Returns the total duration of the album in seconds 
+
+Implements \doxymbox{\hyperlink{classCatalogItem_a76100ae1a9d5909150a1117e1a1872cb}{Catalog\+Item}}.
+
+\Hypertarget{classAlbum_acf226753aa866f27bb95ad5f01f3e602}\index{Album@{Album}!getTrack@{getTrack}}
+\index{getTrack@{getTrack}!Album@{Album}}
+\doxysubsubsection{\texorpdfstring{getTrack()}{getTrack()}}
+{\footnotesize\ttfamily \label{classAlbum_acf226753aa866f27bb95ad5f01f3e602} 
+const \doxymbox{\hyperlink{classTrack}{Track}} \& Album::\+get\+Track (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{index}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Return the track by index \Hypertarget{classAlbum_a5d702e03641a31812abacc85054995aa}\index{Album@{Album}!getTrackCount@{getTrackCount}}
+\index{getTrackCount@{getTrackCount}!Album@{Album}}
+\doxysubsubsection{\texorpdfstring{getTrackCount()}{getTrackCount()}}
+{\footnotesize\ttfamily \label{classAlbum_a5d702e03641a31812abacc85054995aa} 
+size\+\_\+t Album::\+get\+Track\+Count (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Return the number of tracks \Hypertarget{classAlbum_a983fba6619ab87a26f5d806bd25dd2e3}\index{Album@{Album}!getType@{getType}}
+\index{getType@{getType}!Album@{Album}}
+\doxysubsubsection{\texorpdfstring{getType()}{getType()}}
+{\footnotesize\ttfamily \label{classAlbum_a983fba6619ab87a26f5d806bd25dd2e3} 
+std::\+string Album::\+get\+Type (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+! 
+
+Return type of \doxylink{classCatalogItem}{Catalog\+Item} (in this case it\textquotesingle{}s "{}\+Album"{}) 
+
+Implements \doxymbox{\hyperlink{classCatalogItem_a5b20397d855abcb5010bc1f562dd3c01}{Catalog\+Item}}.
+
+\Hypertarget{classAlbum_aaefe6bb3488a096dbb6a66808e3d2508}\index{Album@{Album}!play@{play}}
+\index{play@{play}!Album@{Album}}
+\doxysubsubsection{\texorpdfstring{play()}{play()}}
+{\footnotesize\ttfamily \label{classAlbum_aaefe6bb3488a096dbb6a66808e3d2508} 
+void Album::\+play (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+! 
+
+Plays the album 
+
+Implements \doxymbox{\hyperlink{classCatalogItem_ac7c9a6ba3027091684bdd7754c4e5a9b}{Catalog\+Item}}.
+
+\Hypertarget{classAlbum_a68cff4a751da9a6dc4467273e729582e}\index{Album@{Album}!printItem@{printItem}}
+\index{printItem@{printItem}!Album@{Album}}
+\doxysubsubsection{\texorpdfstring{printItem()}{printItem()}}
+{\footnotesize\ttfamily \label{classAlbum_a68cff4a751da9a6dc4467273e729582e} 
+void Album::\+print\+Item (\begin{DoxyParamCaption}\item[{std::\+ostream \&}]{os}{ = {\ttfamily std:\+:\+cout}}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+! 
+
+Outputs the album and its tracks into ostream(\+STDOUT is defautl) 
+
+Implements \doxymbox{\hyperlink{classCatalogItem_a5ee6865f328eca87f54547efdbd5c8f6}{Catalog\+Item}}.
+
+\Hypertarget{classAlbum_a2b1758e756deedfd92c35136996b8250}\index{Album@{Album}!saveItem@{saveItem}}
+\index{saveItem@{saveItem}!Album@{Album}}
+\doxysubsubsection{\texorpdfstring{saveItem()}{saveItem()}}
+{\footnotesize\ttfamily \label{classAlbum_a2b1758e756deedfd92c35136996b8250} 
+void Album::\+save\+Item (\begin{DoxyParamCaption}\item[{std::\+ostream \&}]{os}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+! 
+
+Save album and its tracks to ostream using \textquotesingle{}\texorpdfstring{$\vert$}{|}\textquotesingle{} as splitter 
+
+Implements \doxymbox{\hyperlink{classCatalogItem_ab3759b86d76df2eb2f1625b027f83b9e}{Catalog\+Item}}.
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Music\+Catalog/\+\doxymbox{\hyperlink{Album_8hpp}{Album.\+hpp}}\end{DoxyCompactItemize}

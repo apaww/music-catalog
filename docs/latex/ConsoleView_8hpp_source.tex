@@ -1,0 +1,42 @@
+\doxysection{Console\+View.\+hpp}
+\hypertarget{ConsoleView_8hpp_source}{}\label{ConsoleView_8hpp_source}\index{MusicCatalog/ConsoleView.hpp@{MusicCatalog/ConsoleView.hpp}}
+\doxymbox{\hyperlink{ConsoleView_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{CatalogStorage_8hpp}{CatalogStorage.hpp}}"{}}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{MusicCatalog_8hpp}{MusicCatalog.hpp}}"{}}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00021\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classConsoleView_a8397d33df025db0893c99bc7632217f2}{ConsoleView}}\ \{}
+\DoxyCodeLine{00022\ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00023\ \ \ \ \ \doxymbox{\hyperlink{classMusicCatalog}{MusicCatalog}}\&\ catalog;}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{classCatalogStorage}{CatalogStorage}}\&\ storage;}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ readNumber()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00027\ \ \ \ \ std::string\ readText(\textcolor{keyword}{const}\ std::string\&\ prompt)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{void}\ printMenu()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{void}\ printPressed(\textcolor{keywordtype}{int}\ command)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordtype}{void}\ addTrack();}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{void}\ addAlbum();}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordtype}{void}\ showCatalog()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordtype}{void}\ removeItem();}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{void}\ showItems(\textcolor{keyword}{const}\ std::vector<CatalogItem*>\&\ items)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordtype}{void}\ searchByArtist()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{void}\ filterByGenre()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keywordtype}{void}\ playItem()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keywordtype}{void}\ saveCatalog()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{void}\ loadCatalog()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{void}\ handleCommand(\textcolor{keywordtype}{int}\ command);}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00042\ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00044\ \ \ \ \ \doxymbox{\hyperlink{classConsoleView_a8397d33df025db0893c99bc7632217f2}{ConsoleView}}(\doxymbox{\hyperlink{classMusicCatalog}{MusicCatalog}}\&\ catalog,\ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{classCatalogStorage}{CatalogStorage}}\&\ storage):\ catalog(catalog),\ storage(storage)\ \{\}}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{classConsoleView_af2456d231887a1fc6a9f4665a9dcdf4e}{run}}();}
+\DoxyCodeLine{00048\ \};}
+
+\end{DoxyCode}

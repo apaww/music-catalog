@@ -1,0 +1,71 @@
+\doxysection{Catalog\+Item.\+hpp}
+\hypertarget{CatalogItem_8hpp_source}{}\label{CatalogItem_8hpp_source}\index{MusicCatalog/CatalogItem.hpp@{MusicCatalog/CatalogItem.hpp}}
+\doxymbox{\hyperlink{CatalogItem_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <stdexcept>}}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00018\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classCatalogItem_a46c048d642b8a92c1d9bf48222b6f4a7}{CatalogItem}}\ \{}
+\DoxyCodeLine{00019\ \ \ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ last\_id;}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{classCatalogItem_aa201cee85657da47c7759cc02fd3f4ed}{item\_id}};\ }
+\DoxyCodeLine{00023\ \ \ \ \ std::string\ \doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}};\ }
+\DoxyCodeLine{00024\ \ \ \ \ std::string\ \doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}};\ }
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{classCatalogItem_a6fc38c9cee1c05683e31ec42666712bc}{year}};\ }
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordtype}{void}\ validate()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}}.empty())\ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}Title\ should\ not\ be\ empty!"{}});}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}}.empty())\ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}Artist\ should\ not\ be\ empty!"{}});}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\doxymbox{\hyperlink{classCatalogItem_a6fc38c9cee1c05683e31ec42666712bc}{year\ <\ 1300\ ||\ year\ >}}\ 2026)\ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}Year\ should\ be\ between\ 1300\ and\ 2026!"{}});}
+\DoxyCodeLine{00031\ \ \ \ \ \}}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00035\ \ \ \ \ \doxymbox{\hyperlink{classCatalogItem_a46c048d642b8a92c1d9bf48222b6f4a7}{CatalogItem}}(\textcolor{keyword}{const}\ std::string\&\ \doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}},\ \textcolor{keyword}{const}\ std::string\&\ \doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}},\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{classCatalogItem_a6fc38c9cee1c05683e31ec42666712bc}{year}}):}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{classCatalogItem_aa201cee85657da47c7759cc02fd3f4ed}{item\_id}}(++last\_id),\ \doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}}(\doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}}),\ \doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}}(\doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}}),\ \doxymbox{\hyperlink{classCatalogItem_a6fc38c9cee1c05683e31ec42666712bc}{year}}(\doxymbox{\hyperlink{classCatalogItem_a6fc38c9cee1c05683e31ec42666712bc}{year}})\ \{}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ validate();}
+\DoxyCodeLine{00038\ \ \ \ \ \}}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keyword}{virtual}\ \doxymbox{\hyperlink{classCatalogItem_a8422d4461f27a3489a37d325cea25878}{\string~CatalogItem}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{classCatalogItem_ac0dd8eb651f7e62ccaf0a20458b8ed2a}{getItemId}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{classCatalogItem_aa201cee85657da47c7759cc02fd3f4ed}{item\_id}};\ \}}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ \doxymbox{\hyperlink{classCatalogItem_a058e1af8efc34e659cb8e9ae13012998}{getTitle}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}};\ \}}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ \doxymbox{\hyperlink{classCatalogItem_a2da8c1d3edadf46a556b829464481c53}{getArtist}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}};\ \}}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{classCatalogItem_aa6689a169f32c49efc86e598a5de3cba}{getYear}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{classCatalogItem_a6fc38c9cee1c05683e31ec42666712bc}{year}};\ \}}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{classCatalogItem_a5ee6865f328eca87f54547efdbd5c8f6}{printItem}}(std::ostream\&\ os\ =\ std::cout)\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00059\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{classCatalogItem_ab3759b86d76df2eb2f1625b027f83b9e}{saveItem}}(std::ostream\&\ os)\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00062\ \ \ \ \ \textcolor{keyword}{virtual}\ std::string\ \doxymbox{\hyperlink{classCatalogItem_a5b20397d855abcb5010bc1f562dd3c01}{getType}}()\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00065\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{classCatalogItem_a76100ae1a9d5909150a1117e1a1872cb}{getDuration}}()\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00068\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{classCatalogItem_ac7c9a6ba3027091684bdd7754c4e5a9b}{play}}()\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keyword}{virtual}\ \doxymbox{\hyperlink{classCatalogItem_a46c048d642b8a92c1d9bf48222b6f4a7}{CatalogItem}}*\ \doxymbox{\hyperlink{classCatalogItem_a42323f01b595e2a340cdedbfa7057811}{clone}}()\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00074\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{classCatalogItem_acba4e1ed1a8999fe6080486bdc7f03ae}{operator<}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classCatalogItem_a46c048d642b8a92c1d9bf48222b6f4a7}{CatalogItem}}\&\ other)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}}\ !=\ other.\doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}})\ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}}\ <\ other.\doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}};}
+\DoxyCodeLine{00076\ }
+\DoxyCodeLine{00077\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}}\ <\ other.\doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}};}
+\DoxyCodeLine{00078\ \ \ \ \ \}}
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00081\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{classCatalogItem_a6fea5cfad999e06eef5b5accbb4298fc}{operator==}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classCatalogItem_a46c048d642b8a92c1d9bf48222b6f4a7}{CatalogItem}}\&\ other)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{classCatalogItem_aa201cee85657da47c7759cc02fd3f4ed}{item\_id}}\ ==\ other.\doxymbox{\hyperlink{classCatalogItem_aa201cee85657da47c7759cc02fd3f4ed}{item\_id}};}
+\DoxyCodeLine{00083\ \ \ \ \ \}}
+\DoxyCodeLine{00084\ }
+\DoxyCodeLine{00085\ \ \ \ \ \textcolor{keyword}{friend}\ std::ostream\&\ operator<<(std::ostream\&\ os,\ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{classCatalogItem}{CatalogItem}}\&\ item);}
+\DoxyCodeLine{00086\ \};}
+\DoxyCodeLine{00087\ }
+\DoxyCodeLine{00088\ std::ostream\&\ operator<<(std::ostream\&\ os,\ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{classCatalogItem}{CatalogItem}}\&\ item);}
+
+\end{DoxyCode}

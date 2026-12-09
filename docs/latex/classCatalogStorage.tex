@@ -1,0 +1,96 @@
+\doxysection{Catalog\+Storage Class Reference}
+\hypertarget{classCatalogStorage}{}\label{classCatalogStorage}\index{CatalogStorage@{CatalogStorage}}
+
+
+Abstract \doxylink{classCatalogStorage}{Catalog\+Storage} class.  
+
+
+
+
+{\ttfamily \+\#include $<$Catalog\+Storage.\+hpp$>$}
+
+Inheritance diagram for Catalog\+Storage:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classCatalogStorage}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \doxymbox{\hyperlink{classCatalogStorage_af570305faed899b96620726bd95a4635}{\texorpdfstring{$\sim$}{\string~}\+Catalog\+Storage}} ()=default
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+virtual void \doxymbox{\hyperlink{classCatalogStorage_aee1dced4bb9598a432540a69010c4a90}{save}} (const \doxymbox{\hyperlink{classMusicCatalog}{Music\+Catalog}} \&catalog, const std::\+string \&filename) const =0
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+virtual void \doxymbox{\hyperlink{classCatalogStorage_a58e9f53e887f1b5ae86844aec82ef61d}{load}} (\doxymbox{\hyperlink{classMusicCatalog}{Music\+Catalog}} \&catalog, const std::\+string \&filename) const =0
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Abstract \doxylink{classCatalogStorage}{Catalog\+Storage} class. 
+
+\begin{DoxyAuthor}{Author}
+apaww 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+1.\+0.\+0 
+\end{DoxyVersion}
+\begin{DoxyDate}{Date}
+2026-\/12-\/08 
+\end{DoxyDate}
+\begin{DoxyWarning}{Warning}
+work in progress 
+\end{DoxyWarning}
+
+
+\label{doc-constructors}
+\Hypertarget{classCatalogStorage_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classCatalogStorage_af570305faed899b96620726bd95a4635}\index{CatalogStorage@{CatalogStorage}!````~CatalogStorage@{\texorpdfstring{$\sim$}{\string~}CatalogStorage}}
+\index{````~CatalogStorage@{\texorpdfstring{$\sim$}{\string~}CatalogStorage}!CatalogStorage@{CatalogStorage}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}CatalogStorage()}{\string~CatalogStorage()}}
+{\footnotesize\ttfamily \label{classCatalogStorage_af570305faed899b96620726bd95a4635} 
+virtual Catalog\+Storage::\+\texorpdfstring{$\sim$}{\string~}\+Catalog\+Storage (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}, {\ttfamily [default]}}
+
+
+
+! 
+
+Default destructor 
+
+\label{doc-func-members}
+\Hypertarget{classCatalogStorage_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classCatalogStorage_a58e9f53e887f1b5ae86844aec82ef61d}\index{CatalogStorage@{CatalogStorage}!load@{load}}
+\index{load@{load}!CatalogStorage@{CatalogStorage}}
+\doxysubsubsection{\texorpdfstring{load()}{load()}}
+{\footnotesize\ttfamily \label{classCatalogStorage_a58e9f53e887f1b5ae86844aec82ef61d} 
+virtual void Catalog\+Storage::\+load (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classMusicCatalog}{Music\+Catalog}} \&}]{catalog}{, }\item[{const std::\+string \&}]{filename}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+! 
+
+Load the catalog from the file 
+
+Implemented in \doxymbox{\hyperlink{classFileCatalogStorage_a64eeeb8544e470e15617caf0d845765d}{File\+Catalog\+Storage}}.
+
+\Hypertarget{classCatalogStorage_aee1dced4bb9598a432540a69010c4a90}\index{CatalogStorage@{CatalogStorage}!save@{save}}
+\index{save@{save}!CatalogStorage@{CatalogStorage}}
+\doxysubsubsection{\texorpdfstring{save()}{save()}}
+{\footnotesize\ttfamily \label{classCatalogStorage_aee1dced4bb9598a432540a69010c4a90} 
+virtual void Catalog\+Storage::\+save (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classMusicCatalog}{Music\+Catalog}} \&}]{catalog}{, }\item[{const std::\+string \&}]{filename}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+! 
+
+Save the catalog into the file 
+
+Implemented in \doxymbox{\hyperlink{classFileCatalogStorage_a09a3647d1d25049ec06b292fbfce9bdb}{File\+Catalog\+Storage}}.
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Music\+Catalog/\+\doxymbox{\hyperlink{CatalogStorage_8hpp}{Catalog\+Storage.\+hpp}}\end{DoxyCompactItemize}

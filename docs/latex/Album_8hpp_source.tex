@@ -1,0 +1,66 @@
+\doxysection{Album.\+hpp}
+\hypertarget{Album_8hpp_source}{}\label{Album_8hpp_source}\index{MusicCatalog/Album.hpp@{MusicCatalog/Album.hpp}}
+\doxymbox{\hyperlink{Album_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{CatalogItem_8hpp}{CatalogItem.hpp}}"{}}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{Track_8hpp}{Track.hpp}}"{}}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classAlbum_a439f7c6bdfffc9292df6e66777ee0de4}{Album}}:\ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{classCatalogItem_a46c048d642b8a92c1d9bf48222b6f4a7}{CatalogItem}}\ \{}
+\DoxyCodeLine{00020\ \ \ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00021\ \ \ \ \ std::vector<Track>\ tracks;}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00025\ \ \ \ \ \doxymbox{\hyperlink{classAlbum_a439f7c6bdfffc9292df6e66777ee0de4}{Album}}(\textcolor{keyword}{const}\ std::string\&\ \doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}},\ \textcolor{keyword}{const}\ std::string\&\ \doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}},\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{classCatalogItem_a6fc38c9cee1c05683e31ec42666712bc}{year}}):\ \doxymbox{\hyperlink{classCatalogItem_a46c048d642b8a92c1d9bf48222b6f4a7}{CatalogItem}}(\doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}},\ \doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}},\ \doxymbox{\hyperlink{classCatalogItem_a6fc38c9cee1c05683e31ec42666712bc}{year}})\ \{\}}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{classAlbum_a0fdd10c391276d88de0993d38c454c21}{addTrack}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classTrack}{Track}}\&\ track)\ \{\ tracks.push\_back(track);\ \}}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \doxymbox{\hyperlink{classAlbum_a5d702e03641a31812abacc85054995aa}{getTrackCount}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ tracks.size();\ \}}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{classTrack}{Track}}\&\ \doxymbox{\hyperlink{classAlbum_acf226753aa866f27bb95ad5f01f3e602}{getTrack}}(\textcolor{keywordtype}{size\_t}\ index)\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ tracks.at(index);\ \}}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{classAlbum_ae311b312a5b8c8793412e4e41ef782dc}{getDuration}}()\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ duration\ =\ 0;}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classTrack}{Track}}\&\ track:\ tracks)\ \{}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ duration\ +=\ track.getDuration();}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ duration;}
+\DoxyCodeLine{00045\ \ \ \ \ \}}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00048\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{classAlbum_a68cff4a751da9a6dc4467273e729582e}{printItem}}(std::ostream\&\ os\ =\ std::cout)\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ minutes\ =\ \doxymbox{\hyperlink{classAlbum_ae311b312a5b8c8793412e4e41ef782dc}{getDuration}}()\ /\ 60;}
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ seconds\ =\ \doxymbox{\hyperlink{classAlbum_ae311b312a5b8c8793412e4e41ef782dc}{getDuration}}()\ \%\ 60;}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00052\ \ \ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}["{}}\ <<\ \doxymbox{\hyperlink{classAlbum_a983fba6619ab87a26f5d806bd25dd2e3}{getType}}()\ <<\ \textcolor{stringliteral}{"{}]\ "{}}\ <<\ \doxymbox{\hyperlink{classCatalogItem_aa201cee85657da47c7759cc02fd3f4ed}{item\_id}}\ <<\ \textcolor{stringliteral}{"{}\ |\ "{}}\ <<\ \doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}}}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\ |\ "{}}\ <<\ \doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}}\ <<\ \textcolor{stringliteral}{"{}\ |\ "{}}\ <<\ \doxymbox{\hyperlink{classCatalogItem_a6fc38c9cee1c05683e31ec42666712bc}{year}}\ <<\ \textcolor{stringliteral}{"{}\ |\ tracks:\ "{}}\ <<\ tracks.size()}
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\ |\ "{}}\ <<\ minutes\ <<\ \textcolor{stringliteral}{"{}:"{}}\ <<\ (seconds\ <\ 10\ ?\ \textcolor{stringliteral}{"{}0"{}}\ :\ \textcolor{stringliteral}{"{}"{}})\ <<\ seconds\ <<\ std::endl;}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classTrack}{Track}}\&\ track:\ tracks)\ \{}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ os\ <<\ \textcolor{stringliteral}{"{}\ \ \ \ "{}};}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ track.printItem(os);}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00060\ \ \ \ \ \}}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00063\ \ \ \ \ std::string\ \doxymbox{\hyperlink{classAlbum_a983fba6619ab87a26f5d806bd25dd2e3}{getType}}()\textcolor{keyword}{\ const\ override\ }\{\ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}Album"{}};\ \}}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{classAlbum_a2b1758e756deedfd92c35136996b8250}{saveItem}}(std::ostream\&\ os)\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ os\ <<\ \doxymbox{\hyperlink{classAlbum_a983fba6619ab87a26f5d806bd25dd2e3}{getType}}()\ <<\ \textcolor{stringliteral}{"{}|"{}}\ <<\ \doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}}\ <<\ \textcolor{stringliteral}{"{}|"{}}\ <<\ \doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}}\ <<\ \textcolor{stringliteral}{"{}|"{}}\ <<\ \doxymbox{\hyperlink{classCatalogItem_a6fc38c9cee1c05683e31ec42666712bc}{year}}\ <<\ \textcolor{stringliteral}{"{}|"{}}\ <<\ tracks.size()\ <<\ std::endl;}
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classTrack}{Track}}\&\ track:\ tracks)\ track.saveItem(os);}
+\DoxyCodeLine{00069\ \ \ \ \ \}}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00072\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{classAlbum_aaefe6bb3488a096dbb6a66808e3d2508}{play}}()\textcolor{keyword}{\ const\ override\ }\{}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Playing\ album\ \(\backslash\)"{}"{}}\ <<\ \doxymbox{\hyperlink{classCatalogItem_a5cc49fdddbb7618472d5ffb11a491bc5}{title}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)"{}\ by\ "{}}\ <<\ \doxymbox{\hyperlink{classCatalogItem_a00cdf10e99c090b18927102932701bda}{artist}}\ <<\ std::endl;}
+\DoxyCodeLine{00074\ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{const}\ \doxymbox{\hyperlink{classTrack}{Track}}\&\ track:\ tracks)\ track.play();}
+\DoxyCodeLine{00075\ \ \ \ \ \}}
+\DoxyCodeLine{00076\ }
+\DoxyCodeLine{00078\ \ \ \ \ \doxymbox{\hyperlink{classCatalogItem_a46c048d642b8a92c1d9bf48222b6f4a7}{CatalogItem}}*\ \doxymbox{\hyperlink{classAlbum_a5822853daa4b1eceefdb496f3e055494}{clone}}()\textcolor{keyword}{\ const\ override\ }\{\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{new}\ \doxymbox{\hyperlink{classAlbum_a439f7c6bdfffc9292df6e66777ee0de4}{Album}}(*\textcolor{keyword}{this});\ \}}
+\DoxyCodeLine{00079\ \};}
+
+\end{DoxyCode}

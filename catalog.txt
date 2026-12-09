@@ -1,0 +1,9 @@
+Track|Bad Guy|Billie Eilish|2019|When We All Fall Asleep|pop|194
+Track|Blinding Lights|The Weeknd|2020|After Hours|synthpop|200
+Track|Get Lucky|Daft Punk|2013|Random Access Memories|funk|369
+Album|Discovery|Daft Punk|2001|2
+Track|One More Time|Daft Punk|2001|Discovery|house|320
+Track|Aerodynamic|Daft Punk|2001|Discovery|house|212
+Album|Random Access Memories|Daft Punk|2013|2
+Track|Giorgio by Moroder|Daft Punk|2013|Random Access Memories|electronic|544
+Track|Contact|Daft Punk|2013|Random Access Memories|electronic|381

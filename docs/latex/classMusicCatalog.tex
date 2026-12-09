@@ -1,0 +1,241 @@
+\doxysection{Music\+Catalog Class Reference}
+\hypertarget{classMusicCatalog}{}\label{classMusicCatalog}\index{MusicCatalog@{MusicCatalog}}
+
+
+\doxylink{classMusicCatalog}{Music\+Catalog} class, owns all Catalog\+Items and manages them.  
+
+
+
+
+{\ttfamily \+\#include $<$Music\+Catalog.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classMusicCatalog_af3f30f5baf63655200d5ae74401cf121}{Music\+Catalog}} ()
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{classMusicCatalog_a1eb97766266504a31eeae883b8349fa5}{Music\+Catalog}} (const \doxymbox{\hyperlink{classMusicCatalog}{Music\+Catalog}} \&other)
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{classMusicCatalog}{Music\+Catalog}} \& \doxymbox{\hyperlink{classMusicCatalog_a04dcdb70fe05aa4e1dfac11f8bd03941}{operator=}} (const \doxymbox{\hyperlink{classMusicCatalog}{Music\+Catalog}} \&other)
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{classMusicCatalog_a55a2f66cae9b7b51a1295a1ff9a398b8}{\texorpdfstring{$\sim$}{\string~}\+Music\+Catalog}} ()
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{classMusicCatalog_aa693969fc6c63266400718154490a21b}{add\+Item}} (\doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}} \texorpdfstring{$\ast$}{*}item)
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+const std::\+vector$<$ \doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}} \texorpdfstring{$\ast$}{*} $>$ \& \doxymbox{\hyperlink{classMusicCatalog_ad85880118472fd0d31b9b262c5bd1bca}{get\+Items}} () const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{classMusicCatalog_a4d31691f35bac8a53b91dc9560948997}{remove\+Item}} (unsigned int item\+\_\+id)
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{classMusicCatalog_a29b7ccd488b3a31abe0a9896700ebc51}{clear}} ()
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{classMusicCatalog_aa1e5955c9df7200fabc4c5b967250ce4}{find\+Item}} (unsigned int item\+\_\+id) const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+std::\+vector$<$ \doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}} \texorpdfstring{$\ast$}{*} $>$ \doxymbox{\hyperlink{classMusicCatalog_a1c634267bee14782271c763bea45eac5}{find\+By\+Artist}} (const std::\+string \&artist) const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+std::\+vector$<$ \doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}} \texorpdfstring{$\ast$}{*} $>$ \doxymbox{\hyperlink{classMusicCatalog_ae19d155f7233ea576d34fc0bf01b9a36}{find\+By\+Genre}} (const std::\+string \&genre) const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{classMusicCatalog_a0b4df7f9cfddb0a2dba1884041a26364}{sort\+By\+Title}} ()
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+unsigned int \doxymbox{\hyperlink{classMusicCatalog_a531ba53be95f0317b9803c217c66af42}{get\+Total\+Duration}} () const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+size\+\_\+t \doxymbox{\hyperlink{classMusicCatalog_a91afaccb5e36aaf73191659ef0e82fc5}{get\+Size}} () const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{classMusicCatalog_a6e64b8c77a0cd937ad4218a8d756504a}{is\+Empty}} () const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{classMusicCatalog_a206320a858ee49e4052bcbc151964f6e}{print\+All}} (std::\+ostream \&os=std::\+cout) const
+\begin{DoxyCompactList}\small\item\em ! \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Friends}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classMusicCatalog_ad8f2cef151cd4ec1219cef327ea54432}\label{classMusicCatalog_ad8f2cef151cd4ec1219cef327ea54432} 
+std::\+ostream \& {\bfseries operator$<$$<$} (std::\+ostream \&os, const \doxymbox{\hyperlink{classMusicCatalog}{Music\+Catalog}} \&catalog)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\doxylink{classMusicCatalog}{Music\+Catalog} class, owns all Catalog\+Items and manages them. 
+
+\begin{DoxyAuthor}{Author}
+apaww 
+\end{DoxyAuthor}
+\begin{DoxyVersion}{Version}
+1.\+0.\+0 
+\end{DoxyVersion}
+\begin{DoxyDate}{Date}
+2026-\/12-\/08 
+\end{DoxyDate}
+
+
+\label{doc-constructors}
+\Hypertarget{classMusicCatalog_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classMusicCatalog_af3f30f5baf63655200d5ae74401cf121}\index{MusicCatalog@{MusicCatalog}!MusicCatalog@{MusicCatalog}}
+\index{MusicCatalog@{MusicCatalog}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{MusicCatalog()}{MusicCatalog()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classMusicCatalog_af3f30f5baf63655200d5ae74401cf121} 
+Music\+Catalog::\+\+Music\+Catalog (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+! 
+
+Default constructor \Hypertarget{classMusicCatalog_a1eb97766266504a31eeae883b8349fa5}\index{MusicCatalog@{MusicCatalog}!MusicCatalog@{MusicCatalog}}
+\index{MusicCatalog@{MusicCatalog}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{MusicCatalog()}{MusicCatalog()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classMusicCatalog_a1eb97766266504a31eeae883b8349fa5} 
+Music\+Catalog::\+\+Music\+Catalog (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classMusicCatalog}{Music\+Catalog}} \&}]{other}{}\end{DoxyParamCaption})}
+
+
+
+! 
+
+Copy constructor \Hypertarget{classMusicCatalog_a55a2f66cae9b7b51a1295a1ff9a398b8}\index{MusicCatalog@{MusicCatalog}!````~MusicCatalog@{\texorpdfstring{$\sim$}{\string~}MusicCatalog}}
+\index{````~MusicCatalog@{\texorpdfstring{$\sim$}{\string~}MusicCatalog}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}MusicCatalog()}{\string~MusicCatalog()}}
+{\footnotesize\ttfamily \label{classMusicCatalog_a55a2f66cae9b7b51a1295a1ff9a398b8} 
+Music\+Catalog::\+\texorpdfstring{$\sim$}{\string~}\+Music\+Catalog (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+! 
+
+Destructor that deletes all items 
+
+\label{doc-func-members}
+\Hypertarget{classMusicCatalog_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classMusicCatalog_aa693969fc6c63266400718154490a21b}\index{MusicCatalog@{MusicCatalog}!addItem@{addItem}}
+\index{addItem@{addItem}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{addItem()}{addItem()}}
+{\footnotesize\ttfamily \label{classMusicCatalog_aa693969fc6c63266400718154490a21b} 
+void Music\+Catalog::\+add\+Item (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}} \texorpdfstring{$\ast$}{*}}]{item}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Adds \doxylink{classCatalogItem}{Catalog\+Item} \Hypertarget{classMusicCatalog_a29b7ccd488b3a31abe0a9896700ebc51}\index{MusicCatalog@{MusicCatalog}!clear@{clear}}
+\index{clear@{clear}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{clear()}{clear()}}
+{\footnotesize\ttfamily \label{classMusicCatalog_a29b7ccd488b3a31abe0a9896700ebc51} 
+void Music\+Catalog::\+clear (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Removes every item from the catalog \Hypertarget{classMusicCatalog_a1c634267bee14782271c763bea45eac5}\index{MusicCatalog@{MusicCatalog}!findByArtist@{findByArtist}}
+\index{findByArtist@{findByArtist}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{findByArtist()}{findByArtist()}}
+{\footnotesize\ttfamily \label{classMusicCatalog_a1c634267bee14782271c763bea45eac5} 
+std::\+vector$<$ \doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}} \texorpdfstring{$\ast$}{*} $>$ Music\+Catalog::\+find\+By\+Artist (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{artist}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Returns all items of the artist \Hypertarget{classMusicCatalog_ae19d155f7233ea576d34fc0bf01b9a36}\index{MusicCatalog@{MusicCatalog}!findByGenre@{findByGenre}}
+\index{findByGenre@{findByGenre}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{findByGenre()}{findByGenre()}}
+{\footnotesize\ttfamily \label{classMusicCatalog_ae19d155f7233ea576d34fc0bf01b9a36} 
+std::\+vector$<$ \doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}} \texorpdfstring{$\ast$}{*} $>$ Music\+Catalog::\+find\+By\+Genre (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{genre}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Returns all tracks and albums of the genre \Hypertarget{classMusicCatalog_aa1e5955c9df7200fabc4c5b967250ce4}\index{MusicCatalog@{MusicCatalog}!findItem@{findItem}}
+\index{findItem@{findItem}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{findItem()}{findItem()}}
+{\footnotesize\ttfamily \label{classMusicCatalog_aa1e5955c9df7200fabc4c5b967250ce4} 
+\doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}} \texorpdfstring{$\ast$}{*} Music\+Catalog::\+find\+Item (\begin{DoxyParamCaption}\item[{unsigned int}]{item\+\_\+id}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Returns item with the given id or nullptr if not found \Hypertarget{classMusicCatalog_ad85880118472fd0d31b9b262c5bd1bca}\index{MusicCatalog@{MusicCatalog}!getItems@{getItems}}
+\index{getItems@{getItems}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{getItems()}{getItems()}}
+{\footnotesize\ttfamily \label{classMusicCatalog_ad85880118472fd0d31b9b262c5bd1bca} 
+const std::\+vector$<$ \doxymbox{\hyperlink{classCatalogItem}{Catalog\+Item}} \texorpdfstring{$\ast$}{*} $>$ \& Music\+Catalog::\+get\+Items (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Returns items \Hypertarget{classMusicCatalog_a91afaccb5e36aaf73191659ef0e82fc5}\index{MusicCatalog@{MusicCatalog}!getSize@{getSize}}
+\index{getSize@{getSize}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{getSize()}{getSize()}}
+{\footnotesize\ttfamily \label{classMusicCatalog_a91afaccb5e36aaf73191659ef0e82fc5} 
+size\+\_\+t Music\+Catalog::\+get\+Size (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Return the number of items in the catalog \Hypertarget{classMusicCatalog_a531ba53be95f0317b9803c217c66af42}\index{MusicCatalog@{MusicCatalog}!getTotalDuration@{getTotalDuration}}
+\index{getTotalDuration@{getTotalDuration}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{getTotalDuration()}{getTotalDuration()}}
+{\footnotesize\ttfamily \label{classMusicCatalog_a531ba53be95f0317b9803c217c66af42} 
+unsigned int Music\+Catalog::\+get\+Total\+Duration (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Returns the total duration in seconds \Hypertarget{classMusicCatalog_a6e64b8c77a0cd937ad4218a8d756504a}\index{MusicCatalog@{MusicCatalog}!isEmpty@{isEmpty}}
+\index{isEmpty@{isEmpty}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{isEmpty()}{isEmpty()}}
+{\footnotesize\ttfamily \label{classMusicCatalog_a6e64b8c77a0cd937ad4218a8d756504a} 
+bool Music\+Catalog::\+is\+Empty (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Check if the catalog is empty \Hypertarget{classMusicCatalog_a04dcdb70fe05aa4e1dfac11f8bd03941}\index{MusicCatalog@{MusicCatalog}!operator=@{operator=}}
+\index{operator=@{operator=}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \label{classMusicCatalog_a04dcdb70fe05aa4e1dfac11f8bd03941} 
+\doxymbox{\hyperlink{classMusicCatalog}{Music\+Catalog}} \& Music\+Catalog::\+operator= (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classMusicCatalog}{Music\+Catalog}} \&}]{other}{}\end{DoxyParamCaption})}
+
+
+
+! 
+
+Assignment operator \Hypertarget{classMusicCatalog_a206320a858ee49e4052bcbc151964f6e}\index{MusicCatalog@{MusicCatalog}!printAll@{printAll}}
+\index{printAll@{printAll}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{printAll()}{printAll()}}
+{\footnotesize\ttfamily \label{classMusicCatalog_a206320a858ee49e4052bcbc151964f6e} 
+void Music\+Catalog::\+print\+All (\begin{DoxyParamCaption}\item[{std::\+ostream \&}]{os}{ = {\ttfamily std:\+:\+cout}}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Output every item into the ostream (STDOUT by default) \Hypertarget{classMusicCatalog_a4d31691f35bac8a53b91dc9560948997}\index{MusicCatalog@{MusicCatalog}!removeItem@{removeItem}}
+\index{removeItem@{removeItem}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{removeItem()}{removeItem()}}
+{\footnotesize\ttfamily \label{classMusicCatalog_a4d31691f35bac8a53b91dc9560948997} 
+bool Music\+Catalog::\+remove\+Item (\begin{DoxyParamCaption}\item[{unsigned int}]{item\+\_\+id}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Removes the item by id \Hypertarget{classMusicCatalog_a0b4df7f9cfddb0a2dba1884041a26364}\index{MusicCatalog@{MusicCatalog}!sortByTitle@{sortByTitle}}
+\index{sortByTitle@{sortByTitle}!MusicCatalog@{MusicCatalog}}
+\doxysubsubsection{\texorpdfstring{sortByTitle()}{sortByTitle()}}
+{\footnotesize\ttfamily \label{classMusicCatalog_a0b4df7f9cfddb0a2dba1884041a26364} 
+void Music\+Catalog::\+sort\+By\+Title (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+! 
+
+Sort the items by title, then artist 
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+Music\+Catalog/\+\doxymbox{\hyperlink{MusicCatalog_8hpp}{Music\+Catalog.\+hpp}}\end{DoxyCompactItemize}

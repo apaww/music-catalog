@@ -1,0 +1,11 @@
+OUTPUT_LANGUAGE = English
+
+PROJECT_NAME = "Music Catalog"
+
+PROJECT_NUMBER = "1.0.0"
+
+OUTPUT_DIRECTORY = ./docs
+
+INPUT = ./MusicCatalog/CatalogItem.hpp ./MusicCatalog/Track.hpp ./MusicCatalog/Album.hpp ./MusicCatalog/MusicCatalog.hpp ./MusicCatalog/CatalogStorage.hpp ./MusicCatalog/FileCatalogStorage.hpp ./MusicCatalog/ItemFactory.hpp ./MusicCatalog/ConsoleView.hpp
+
+RECURSIVE = NO
